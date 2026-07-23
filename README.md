@@ -6,7 +6,7 @@ AGID country repository for Mongolia (MN).
 
 - Generated from parent repository: `AGID`
 - Country pack contract: `agid-postal-country-pack-v0.1`
-- Generated at: `2026-07-23T06:12:06.057Z`
+- Generated at: `2026-07-23T08:23:39.938Z`
 - Publication status: `draft`
 - Postal lookup and delivery claims: disabled
 

@@ -57,7 +57,22 @@
     {
       "id": "delivery-claim-disabled",
       "required": true
+    },
+    {
+      "id": "postal-source-readiness-recorded",
+      "required": true
     }
   ],
-  "postalSourceReadiness": null
+  "postalSourceReadiness": {
+    "schemaId": "agid-mongolia-postal-source-readiness-v0.1",
+    "publicationStatus": "draft",
+    "realPostalLookupEnabled": false,
+    "deliveryClaimEnabled": false,
+    "blockedGateIds": [
+      "postal-mapping-reuse-rights",
+      "administrative-geodata-reuse-rights",
+      "postal-code-mapping-and-coverage-evidence",
+      "version-freshness-and-correction-path"
+    ]
+  }
 }
