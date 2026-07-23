@@ -1,0 +1,9 @@
+{
+  "name": "agid-country-mn",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  }
+}

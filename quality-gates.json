@@ -1,0 +1,63 @@
+{
+  "schemaId": "agid-country-repository-quality-gates-v0.1",
+  "repository": "agid-country-mn",
+  "gates": [
+    {
+      "id": "breadcrumb-round-trip",
+      "required": true
+    },
+    {
+      "id": "admin-parent-child-consistency",
+      "required": true
+    },
+    {
+      "id": "postal-agid-status-explicit",
+      "required": true
+    },
+    {
+      "id": "translation-order-preserved",
+      "required": true
+    },
+    {
+      "id": "validation-warning-catalog-covered",
+      "required": true
+    },
+    {
+      "id": "synthetic-conformance-fixtures-present",
+      "required": true
+    },
+    {
+      "id": "no-raw-personal-address-in-github",
+      "required": true
+    },
+    {
+      "id": "no-recipient-fixtures",
+      "required": true
+    },
+    {
+      "id": "no-private-coordinate-dumps",
+      "required": true
+    },
+    {
+      "id": "safe-synthetic-test-data-only",
+      "required": true
+    },
+    {
+      "id": "source-license-ledger-present",
+      "required": true
+    },
+    {
+      "id": "large-geo-data-externalized",
+      "required": true
+    },
+    {
+      "id": "real-postal-lookup-disabled",
+      "required": true
+    },
+    {
+      "id": "delivery-claim-disabled",
+      "required": true
+    }
+  ],
+  "postalSourceReadiness": null
+}

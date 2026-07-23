@@ -1,0 +1,30 @@
+{
+  "schemaId": "agid-country-repository-scaffold-v0.1",
+  "repository": "agid-country-mn",
+  "countryCode": "MN",
+  "countryName": "Mongolia",
+  "generatedAt": "2026-07-23T06:12:06.057Z",
+  "publicationStatus": "draft",
+  "parentRepository": "AGID",
+  "requiredRoles": [
+    "country-address-model",
+    "administrative-crosswalk",
+    "postal-agid-crosswalk",
+    "normalization-rules",
+    "translation-rules",
+    "validation-rules",
+    "conformance-test-data"
+  ],
+  "roleCoverage": {
+    "ready": true,
+    "provided": 7,
+    "required": 7,
+    "missing": []
+  },
+  "privacy": {
+    "containsPersonalData": false,
+    "containsRawThirdPartyData": false,
+    "realPostalLookupEnabled": false,
+    "deliveryClaimEnabled": false
+  }
+}

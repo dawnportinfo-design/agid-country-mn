@@ -1,0 +1,21 @@
+{
+  "schemaId": "agid-country-repository-compatibility-v0.1",
+  "repository": "agid-country-mn",
+  "countryCode": "MN",
+  "parentRepository": "AGID",
+  "countryPackSchemaId": "agid-postal-country-pack-v0.1",
+  "countryPackVersion": "agid-postal-country-pack-v0.1",
+  "agidContractBoundary": "Country repos own local rules; AGID core owns the common graph, identifiers, privacy gates, and conformance semantics.",
+  "synchronization": {
+    "mode": "parent-generated-country-review",
+    "parentResponsibilities": [
+      "Own the common address graph, identifiers, privacy gates, and cross-country conformance semantics.",
+      "Regenerate the country scaffold after accepted country-rule changes."
+    ],
+    "countryRepositoryResponsibilities": [
+      "Review country-specific rules, source metadata, synthetic fixtures, and quality-gate changes independently.",
+      "Keep postal, source, and coverage claims explicit and conservative."
+    ],
+    "breakingChangePolicy": "Update the country-pack schema/version contract and conformance fixtures together in a reviewed parent AGID change."
+  }
+}
